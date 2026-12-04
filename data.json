@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-03T16:57:39.931871",
+  "last_updated": "2026-12-04T22:15:18.202397",
   "channels": {
     "ardentnews": {
       "name": "아던트뉴스 생활·문화",
@@ -36,6 +36,62 @@
   },
   "articles": [
     {
+      "title": "\"계란빵 만들 때 밀가루 대신 '이 가루' 넣어보세요\"... 겨울철 간식으로 이만한 게 없습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22427",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"동굴은 계단 오르내리다 지친다는 편견이 깨졌어요\"… 유모차도 그대로 들어가는 연중무휴 명소",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22462",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"냉동 가래떡 전자레인지에 해동하지마세요\"… '이렇게' 해야 떡집에서 먹던 그 식감이 나옵니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22432",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"붉은 포인세티아 수놓은 정원, 65세 이상은 무료\"... 역에서 10분 거리 겨울꽃·열대식물 수목원",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22461",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"등갈비 김치찜 만들 때 딱 '이 순서'대로 해보세요\"... 온 가족이 밥 두 공기씩 비우게 됩니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22421",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"45도 비탈에 논이 108층이나 쌓였다니\"... 입장·주차 전부 무료인 바다뷰 계단식 논 마을",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22459",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"싱크대 물때에 락스 대신 '이 물' 부어보세요\"… 구석 얼룩까지 말끔히 지워졌습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22423",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"수직 절벽과 3개 오름 한눈에 펼쳐지네\"... 해발 1,700m 편도 3시간 만에 오르는 트레킹 코스",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22458",
+      "published_date": "2026-12-05",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
       "title": "\"삼겹살 구울 때 '이 가루' 한 스푼 뿌려보세요\"... 겉은 바삭하고 속은 촉촉해집니다",
       "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22501",
       "published_date": "2026-12-04",
@@ -55,6 +111,326 @@
       "published_date": "2026-12-04",
       "channel": "ardentnews",
       "collected_date": "2026-12-03"
+    },
+    {
+      "title": "\"다 쓰고 남은 양파망 버리지 말고 욕실로 가져가보세요\"... 진작 이렇게 쓸 걸 그랬습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22422",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"호빵을 뒤집어서 컵 위에 올려보세요\"... 이 좋은 걸 왜 이제야 알았을까요",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22414",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"개장 70일 만에 30만 명이 몰린 이유가 있네요\"…겨울바다가 양옆으로 열리는 해상길",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22420",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"곤돌라 15분에 걸어서 20분이면 눈꽃 정상이라니\"… 입장 무료에 주차까지 되는 겨울 국립공원",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22419",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"호떡 만들 때 밀가루 반죽부터 하지 마세요\"... '이렇게' 만들었더니 온 가족이 칭찬합니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22412",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "“해발 800m 바위 능선에 207m 길을 놓았다고?”… 잔도·구름계단·출렁다리로 이어지는 트레킹 명소",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22410",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"겨울철 창문 결로, 그냥 닦기만 하지 마세요\"... 곰팡이 싹 잡는 관리 순서가 따로 있습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22413",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"1,000원에 스케이트·헬멧·무릎보호대까지 빌려주네\"... 12월 18일 열리는 부담 없는 겨울 여행",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22455",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"두부구이 만들 때 '이 가루' 한 스푼 넣어보세요\"... 평범한 두부가 별미로 확 바뀝니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22411",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"겨울철 샤워할 때 비누로 박박 씻지 마세요\"... 진작 이렇게 씻을 걸 그랬습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22402",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"여름엔 냉기 겨울엔 바위틈에서 따뜻한 바람이 나온다고?\"... 입장·주차 무료인 세계지질공원 명소",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22451",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"2시간 반 걸었더니 4개 명산이 한눈에 들어와요\"… 입장료 무료에 눈꽃 피는 백두대간 능선 코스",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22447",
+      "published_date": "2026-12-04",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "[위키꿀팁] '옷 커버'에 포장지 롤을 걸어 보세요…서랍 한 칸이 비게 됩니다",
+      "url": "https://www.wikitree.co.kr/articles/1180578",
+      "published_date": "2026-12-04",
+      "channel": "wikitree",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "김장김치는 비닐 말고 ‘이걸로’ 덮으세요…내년 봄까지 '아삭' 유지됩니다 [위키꿀팁]",
+      "url": "https://www.wikitree.co.kr/articles/1180043",
+      "published_date": "2026-12-04",
+      "channel": "wikitree",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "두루마리 휴지 ‘이 방향’으로 거세요… 정답은 따로 있었습니다 [위키꿀팁]",
+      "url": "https://www.wikitree.co.kr/articles/1179486",
+      "published_date": "2026-12-04",
+      "channel": "wikitree",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "[위키꿀팁] 생고기 닦은 '수세미'를 설거지에 쓰면 위험합니다, 키친타월을 쓰세요",
+      "url": "https://www.wikitree.co.kr/articles/1180541",
+      "published_date": "2026-12-04",
+      "channel": "wikitree",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"중국에선 금값으로 팔리는데..\" 한국인 90%가 잡초라며 뿌리째 뽑아 버리는 채소 1위\n작성시간\n21시간 전조회수 2,522",
+      "url": "https://v.daum.net/v/VX4mEOZvwg",
+      "published_date": "2026-12-04",
+      "channel": "daum_helshu",
+      "channel_name": "헬슈오",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"보이면 무조건 많이 드세요..\" 식당에서 다들 남기는 60대 혈당 쑥 내려가는 보약 나물\n작성시간\n15시간 전조회수 330",
+      "url": "https://v.daum.net/v/YWLJFqMVCt",
+      "published_date": "2026-12-04",
+      "channel": "daum_helshu",
+      "channel_name": "헬슈오",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"보약보다 좋은 차입니다..\" 한국인 90%가 모르는 아침 공복 '천연 소염제'\n작성시간\n17시간 전조회수 4",
+      "url": "https://v.daum.net/v/zRWwfRkLQJ",
+      "published_date": "2026-12-04",
+      "channel": "daum_helshu",
+      "channel_name": "헬슈오",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"바나나가 문제였다..\" 27년차 의사가 경고한 멀쩡한 간 다 망가뜨리는 '이 방법'\n작성시간\n6일 전조회수 3",
+      "url": "https://v.daum.net/v/7Q0IkWu5zN",
+      "published_date": "2026-12-04",
+      "channel": "daum_helshu",
+      "channel_name": "헬슈오",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"맥주의 47배..\" 자기 전에 먹으면 60대 밤마다 소변 때문에 잠 깨는 최악의 음식\n작성시간\n13시간 전",
+      "url": "https://v.daum.net/v/6IaCd7Q9hY",
+      "published_date": "2026-12-04",
+      "channel": "daum_helshu",
+      "channel_name": "헬슈오",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"흰쌀밥에 한 줌만 넣어 드세요\" 60대 혈액 맑게 하고 묵은 부종 싹 빼주는 1등 곡물\n작성시간\n19시간 전조회수 1,434",
+      "url": "https://v.daum.net/v/0PtCHFV7IK",
+      "published_date": "2026-12-04",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"곰팡이 독소를 내 가족에게 먹였구나..\" 빡빡 씻어도 간수치 폭발하는 '겨울 간식'\n작성시간\n21시간 전조회수 1,230",
+      "url": "https://v.daum.net/v/U4tdxirNnW",
+      "published_date": "2026-12-04",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"마트 갈 때마다 한 박스 사오세요\" 아침마다 먹으면 암세포가 가장 싫어하는 항산화 보약\n작성시간\n1일 전조회수 862",
+      "url": "https://v.daum.net/v/XA1uFQjJ0l",
+      "published_date": "2026-12-04",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"산삼 부럽지 않습니다..\" 60대 굳은 혈관 기름때 씻어내고 장속 면역력 높이는 채소\n작성시간\n17시간 전조회수 586",
+      "url": "https://v.daum.net/v/bj0TJjlwhT",
+      "published_date": "2026-12-04",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"현미 귀리 싹 다 제쳤습니다\" 밥 지을때 한 줌 넣으면 내장지방 쏙 빼주는 '이 곡물'\n작성시간\n1일 전조회수 373",
+      "url": "https://v.daum.net/v/3y4WqQjJPe",
+      "published_date": "2026-12-04",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"제발 도려내지 마세요...\" 위암 막아주는 항암 성분은 '이 부위'에 몰려 있습니다\n작성시간\n23시간 전조회수 218",
+      "url": "https://v.daum.net/v/FR1jl7Q9pg",
+      "published_date": "2026-12-04",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"시금치의 47배..\" 기력없는 60대 손목·허리 뼈 튼튼하게 채워주는 '1등 채소'\n작성시간\n1일 전",
+      "url": "https://v.daum.net/v/4g1xCZb0oZ",
+      "published_date": "2026-12-04",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"코스트코 또 대박쳤다..\" 개당 600원꼴인데 맛까지 미쳤다는 '이 제품'\n작성시간\n14시간 전조회수 7,200",
+      "url": "https://v.daum.net/v/G2SrSXB3p1",
+      "published_date": "2026-12-04",
+      "channel": "daum_ten",
+      "channel_name": "텐꿀팁",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"코스트코 미친 신상 나왔다..\" 사람들 2박스씩 쓸어담는 인기대란 '이것'\n작성시간\n14시간 전조회수 5,050",
+      "url": "https://v.daum.net/v/uJZvZU6bW0",
+      "published_date": "2026-12-04",
+      "channel": "daum_ten",
+      "channel_name": "텐꿀팁",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "고구마 '이렇게' 먹는 법, 왜 진작 몰랐을까? 한국인 90% 놓친 고구마 \"진짜 꿀팁\"\n작성시간\n19시간 전조회수 4,382",
+      "url": "https://v.daum.net/v/4GRW3zx273",
+      "published_date": "2026-12-04",
+      "channel": "daum_ten",
+      "channel_name": "텐꿀팁",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"코스트코 제대로 일냈다..\" 개당 1600원에 풀려 가성미 미쳤다는 '신상 빵'\n작성시간\n15시간 전조회수 3,833",
+      "url": "https://v.daum.net/v/Hx9BIWu5C5",
+      "published_date": "2026-12-04",
+      "channel": "daum_ten",
+      "channel_name": "텐꿀팁",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "아침 사과, '이렇게' 먹어야 비타민 흡수율 300% 높아집니다\n작성시간\n22시간 전조회수 500",
+      "url": "https://v.daum.net/v/PHXvzirNvr",
+      "published_date": "2026-12-04",
+      "channel": "daum_ten",
+      "channel_name": "텐꿀팁",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"출출할 때 1~2개 먹었을 뿐인데..\" 대장 용종에 먹이 주는 셈입니다\n작성시간\n20시간 전조회수 3.3만",
+      "url": "https://v.daum.net/v/pYpegkTsah",
+      "published_date": "2026-12-04",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"밤도, 고구마도 아니다..\" 60대가 꾸준히 먹으면 혈관 수명 10년 늘어나는 음식\n작성시간\n21시간 전조회수 8,292",
+      "url": "https://v.daum.net/v/3KvVb4oMMH",
+      "published_date": "2026-12-04",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"아침 공복에는 독입니다..\" 위산 역류하고 위경련까지 부르는 최악의 음식\n작성시간\n22시간 전조회수 31",
+      "url": "https://v.daum.net/v/7Kq3QwYCCi",
+      "published_date": "2026-12-04",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"겨울마다 한 박스씩 쟁여두는데..\" 당뇨와 췌장암 먹이라는 '이 음식'\n작성시간\n2일 전조회수 4",
+      "url": "https://v.daum.net/v/8lgJlFV7UU",
+      "published_date": "2026-12-04",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"쌈무의 47배..\" 삼겹살과 같이 먹으면 암 예방하는 1등 채소\n작성시간\n17시간 전조회수 3",
+      "url": "https://v.daum.net/v/pYWwfRkLhc",
+      "published_date": "2026-12-04",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"연근의 47배..\" 매일 볶아 먹었더니 60대 굳은 관절 되살리는 1등 뿌리채소\n작성시간\n16시간 전조회수 3",
+      "url": "https://v.daum.net/v/bgc5lHqFWh",
+      "published_date": "2026-12-04",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"몸에 좋다고 매일 무쳐 먹었는데..\" 삶아도 발암물질 80% 남는다는 \"국민 나물\"\n작성시간\n18시간 전조회수 3",
+      "url": "https://v.daum.net/v/8mDVF7Q9ln",
+      "published_date": "2026-12-04",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "\"달달한 라떼를 딱 2주만 끊었더니..\" 몸속 혈당이 얼마나 망가졌는지 알게되었습니다\n작성시간\n2026. 8. 23.조회수 4",
+      "url": "https://v.daum.net/v/1JuCi0gRfR",
+      "published_date": "2026-12-04",
+      "channel": "daum_ingam",
+      "channel_name": "인감군의건강정보",
+      "collected_date": "2026-12-04"
+    },
+    {
+      "title": "일본에선 \"최고로 뽑힌 1위 운동인데\" 한국은 좋은지 몰라서 천대하는 운동\n작성시간\n2026. 5. 25.조회수 2",
+      "url": "https://v.daum.net/v/2OaAe93GGx",
+      "published_date": "2026-12-04",
+      "channel": "daum_living",
+      "channel_name": "리빙어게인",
+      "collected_date": "2026-12-04"
     },
     {
       "title": "\"동지팥죽 만들 때 불린 쌀 바로 갈지 마세요\"... 진작 이 방법으로 만들 걸 그랬습니다",
@@ -24714,448 +25090,16 @@
       "channel": "daum_living",
       "channel_name": "리빙어게인",
       "collected_date": "2026-10-05"
-    },
-    {
-      "title": "\"물 담은 분무기에 린스 한 방울 부어 보세요\"... 온 가족이 2주일째 칭찬합니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19910",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-03"
-    },
-    {
-      "title": "\"걷다 지치면 차로 옮겨 타도 되는 길이라고요?\"… 데크와 경관도로가 이어진 임시 개통 해안길",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19891",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-03"
-    },
-    {
-      "title": "\"냉장고에 '이 가루' 펼쳐서 넣어보세요\"... 비싼 탈취제 이제 안 사도 되니 너무 좋네요",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19903",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-03"
-    },
-    {
-      "title": "\"걷지 않고 해발 1,458m 능선까지 올라간다니\"… 360도 회전하는 다리 끝 조망 스카이워크",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19886",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-03"
-    },
-    {
-      "title": "\"붉은 꽃밭 만개한 휴양림에서 49,000원 내고 1박 했어요\"... 꽃무릇 지면 단풍 오는 힐링 명소",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19954",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"벽지 곰팡이에 '이 액체' 붓으로 발라보세요\"... 30년차 청소업체 사장님도 이렇게 합니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19940",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"50년간 닫혀 있던 성벽길 10월부터 열리네요\"... 왕복 1시간 30분 걸리는 무료 트레킹 코스",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19952",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"구멍 난 고무장갑 버리지 말고 잘라 보세요\"... 이런 쓰임새가 있는지 처음 알았습니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=20035",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"종량제봉투 사 오자마자 '여기' 걸어보세요\"... 간단한데 너무 편합니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19936",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"146억 원 들였는데 4인 1박이 6만 원대라니\"... 유럽풍 숙소에 주차까지 편한 국립공원 생태 시설",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19950",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"86만 명이 찾았다더니 규모와 꽃향기부터 다르네\"... 바닷길 따라 핀 10만 본 국화꽃 명소",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19934",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"고기 굽고 프라이팬에 '이 가루' 듬뿍 뿌려보세요\"... 기름기가 덩어리째 긁혀 나옵니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19935",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"가을 불청객 '이 벌레', 집안 여기부터 막으세요\"... 지긋지긋했는데 이제 안 보입니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19932",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"2만 평 들판이 분홍·자주빛 천일홍으로 번진다니\"…50여 종 가을꽃 가득 핀 정원",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19889",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"축구장 50개 넘는 정원이 온통 하얗게 물든다니\"… 무료 순환버스까지 다니는 구절초 축제",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19931",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"욕실 휴지통에 '이 껍질' 넣어보세요\"... 퀴퀴한 냄새 사라지고 상쾌해집니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19921",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"콩나물무침 만들 때 '이 액체' 한 스푼만 넣어보세요\"... 아삭한 식감에 감칠맛까지 확 살아납니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19929",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"국내 최초 탑 하나로 매단 다리를 건넌다니\"… 105m 주탑이 이정표 되어주는 바다 위 트레킹 코스",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19930",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"밤 보관은 제발 '이 순서' 대로 하세요\"... 곰팡이 걱정 없이 오래 두고 먹을 수 있습니다",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19924",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"지하철역 10분 거리에 이런 풍경이\"… 분홍빛 억새가 1㎞ 이어지는 무료 강변 공원",
-      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=19928",
-      "published_date": "2026-10-04",
-      "channel": "ardentnews",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "쥐띠·호랑이띠는 행운, 소띠·토끼띠는 주의…09/28-10/04 띠별 운세 총정리",
-      "url": "https://www.wikitree.co.kr/articles/1163462",
-      "published_date": "2026-10-04",
-      "channel": "wikitree",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "10월 5일 12지지 운세 공개, 띠별로 크게 달라진다 (+상세운세)",
-      "url": "https://www.wikitree.co.kr/articles/1162800",
-      "published_date": "2026-10-04",
-      "channel": "wikitree",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "젖은 우산 접어 세우기 전에 '이것'부터 해보세요…현관 젖은 발자국이 줄어듭니다",
-      "url": "https://www.wikitree.co.kr/articles/1163917",
-      "published_date": "2026-10-04",
-      "channel": "wikitree",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "마트 냉동 코너에서 '이것' 보이면 집어 오세요… 한 봉지 사 와야 하는 이유",
-      "url": "https://www.wikitree.co.kr/articles/1163904",
-      "published_date": "2026-10-04",
-      "channel": "wikitree",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"아침에 계란 대신 먹었는데..\" 60대 막힌 혈관 뻥 뚫어주는 보약 음식\n작성시간\n11시간 전조회수 509",
-      "url": "https://v.daum.net/v/HqNMtw2uML",
-      "published_date": "2026-10-04",
-      "channel": "daum_helshu",
-      "channel_name": "헬슈오",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "“하루에 딱 8분 운동했는데..“ 60대 치솟는 혈당 내려주는 당뇨 예방 '이 운동'\n작성시간\n17시간 전조회수 379",
-      "url": "https://v.daum.net/v/8z4rDopXl6",
-      "published_date": "2026-10-04",
-      "channel": "daum_helshu",
-      "channel_name": "헬슈오",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"라면의 47배..\" 60대 이후 서서히 췌장을 녹이는 최악의 음식 1위\n작성시간\n4일 전조회수 3",
-      "url": "https://v.daum.net/v/Qowl8brN5a",
-      "published_date": "2026-10-04",
-      "channel": "daum_helshu",
-      "channel_name": "헬슈오",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"입맛 없을 때 밥에 올려 먹었는데..\" 60대 췌장 망가뜨리는 암 유발 반찬 1위\n작성시간\n13시간 전조회수 2",
-      "url": "https://v.daum.net/v/tvEpFrV7EU",
-      "published_date": "2026-10-04",
-      "channel": "daum_helshu",
-      "channel_name": "헬슈오",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"지금껏 독을 먹어왔구나..\" 한국인 90%가 생으로 잘못 먹는 의외의 채소 1위\n작성시간\n2026. 9. 22.조회수 2",
-      "url": "https://v.daum.net/v/z9is14qFn4",
-      "published_date": "2026-10-04",
-      "channel": "daum_helshu",
-      "channel_name": "헬슈오",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"소고기, 우유 모두 제쳤다..\" 기력없는 60대 팔다리 근육 '빵' 채워주는 음식 1위\n작성시간\n15시간 전조회수 1,258",
-      "url": "https://v.daum.net/v/t79XwgUZJE",
-      "published_date": "2026-10-04",
-      "channel": "daum_wellness",
-      "channel_name": "웰니스업",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"하루 한번 챙겨 드세요..\" 아침 공복에 먹으면 암 걱정 '뚝' 사라지는 '보약 음식'\n작성시간\n13시간 전조회수 582",
-      "url": "https://v.daum.net/v/qnEpFrV7Yl",
-      "published_date": "2026-10-04",
-      "channel": "daum_wellness",
-      "channel_name": "웰니스업",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"한국인 90% 그냥 먹는데..\" 기름에 볶는 순간 항암 효과 37배 폭발하는 채소\n작성시간\n17시간 전조회수 97",
-      "url": "https://v.daum.net/v/pEhbqtjJeV",
-      "published_date": "2026-10-04",
-      "channel": "daum_wellness",
-      "channel_name": "웰니스업",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"생강의 47배..\" 60대가 자주 먹으면 세포노화 늦추고 면역력 높이는 1등 음식\n작성시간\n11시간 전",
-      "url": "https://v.daum.net/v/8Htvi7rNla",
-      "published_date": "2026-10-04",
-      "channel": "daum_wellness",
-      "channel_name": "웰니스업",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"미국 코스트코에서도 난리났다..\" 한국에서도 쓸어 담는다는 인기 폭발 '이 제품'\n작성시간\n11시간 전조회수 2,654",
-      "url": "https://v.daum.net/v/pxJfYN71X3",
-      "published_date": "2026-10-04",
-      "channel": "daum_ten",
-      "channel_name": "텐꿀팁",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"소금을 음식에만 넣지 마세요..\" 한국인 10명 중 9명 몰랐던 소금 \"진짜 꿀팁\"\n작성시간\n17시간 전조회수 1,154",
-      "url": "https://v.daum.net/v/Vgwp3YiPez",
-      "published_date": "2026-10-04",
-      "channel": "daum_ten",
-      "channel_name": "텐꿀팁",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"김치전 진작 이것으로 구울걸..\" 가족들이 2접시 싹 비운 김치전 레시피\n작성시간\n14시간 전조회수 4",
-      "url": "https://v.daum.net/v/6VEVi7rNsd",
-      "published_date": "2026-10-04",
-      "channel": "daum_ten",
-      "channel_name": "텐꿀팁",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"묵은지 진작 이렇게 할걸..\" 주부들 90% 몰랐던 묵은지 \"진짜꿀팁\"\n작성시간\n2026. 8. 1.조회수 3",
-      "url": "https://v.daum.net/v/2YiteUu598",
-      "published_date": "2026-10-04",
-      "channel": "daum_ten",
-      "channel_name": "텐꿀팁",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"황태, 계란 다 제쳤다..\" 60대 근손실 막고 팔다리 근육 채워주는 고단백 음식\n작성시간\n17시간 전조회수 1.4만",
-      "url": "https://v.daum.net/v/4ZuonPYClP",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"계란, 아보카도 다 제쳤다..\" 아침 공복에 먹으면 뇌세포 살리고 치매 예방하는 음식\n작성시간\n18시간 전조회수 463",
-      "url": "https://v.daum.net/v/z3d2FWJ6BO",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"생으로 먹으면 49배 좋은데..\" 한국인 90% 몰라서 푹 쪄먹는 '이 채소'\n작성시간\n11시간 전조회수 253",
-      "url": "https://v.daum.net/v/tJgQ5EKpnm",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"곶감의 47배..\" 먹자마자 혈액 끈적해지고 고지혈증 부르는 최악의 과일\n작성시간\n10시간 전조회수 3",
-      "url": "https://v.daum.net/v/Xzzqp5aeev",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"일본에선 고급 생선 대접받는데..\" 한국에선 마트에 흔하게 깔린 의외의 생선\n작성시간\n15시간 전조회수 3",
-      "url": "https://v.daum.net/v/BpCL9pEoSm",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"멸치, 고등어 다 제쳤다..\" 60대 욱신거리던 무릎 통증 싹 가라앉힌 1등 보약\n작성시간\n12시간 전조회수 2",
-      "url": "https://v.daum.net/v/KBZ9VGnQt3",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"삼겹살은 약과였다..\" 대장암 환자들이 \"먹지 말걸\" 통곡한 외식음식 1위\n작성시간\n13시간 전조회수 2",
-      "url": "https://v.daum.net/v/pfpoi7rNHT",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"송편도 찹쌀떡도 아니다..\" 당뇨 말기 환자가 \"먹지말걸\" 후회한 최악의 간식\n작성시간\n16시간 전조회수 2",
-      "url": "https://v.daum.net/v/GHwlrau52q",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"소고기 사먹을 돈 아끼세요..\" 기력 떨어지는 60대 꼭 먹어야 할 가을 보양식 1위\n작성시간\n2026. 9. 25.조회수 2",
-      "url": "https://v.daum.net/v/09Ni7otWtH",
-      "published_date": "2026-10-04",
-      "channel": "daum_dogam",
-      "channel_name": "채널도감",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"장 보러 가면 묶음으로 챙겨오세요..\" 저렴한데 활용도까지 높은 건강 식재료\n작성시간\n14시간 전조회수 562",
-      "url": "https://v.daum.net/v/1xIxj2lwib",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"소고기만 찾을 필요 없습니다..\" 하체 힘 떨어지는 60대가 챙기기 좋은 고단백 음식\n작성시간\n13시간 전조회수 284",
-      "url": "https://v.daum.net/v/y8gZGjztJ3",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"60대부터 이 국물은 줄이세요..\" 매일 밥상에 올리기엔 나트륨 부담 큰 반찬\n작성시간\n12시간 전조회수 256",
-      "url": "https://v.daum.net/v/KYBdi7rNMf",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"저녁보다 점심에 드세요..\" 먹는 시간만 바꿔도 몸의 부담이 달라질 수 있는 음식\n작성시간\n1일 전조회수 95",
-      "url": "https://v.daum.net/v/qOVlLh4qZJ",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"습관처럼 매일 여러 잔 드셨나요..\" 중년 이후 섭취량부터 확인해야 할 의외의 음료\n작성시간\n15시간 전조회수 53",
-      "url": "https://v.daum.net/v/xdKHDopXng",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "“마늘보다 훨씬 의외였습니다…” 중년 혈관 건강 챙길 때 식탁에 올리기 좋은 뜻밖의 음식\n작성시간\n17시간 전조회수 10",
-      "url": "https://v.daum.net/v/uXCNGCPKfq",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"싸다고 대용량으로 쟁여두지 마세요..\" 오래 보관할수록 맛과 품질 빠르게 떨어지는 식재료\n작성시간\n16시간 전조회수 6",
-      "url": "https://v.daum.net/v/YM8d6BOcHJ",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "“뷔페 가면 이것부터 담으세요” 비싼 메뉴보다 제대로 먹으면 만족도 높은 음식\n작성시간\n1일 전조회수 2",
-      "url": "https://v.daum.net/v/7PgVl4hDqi",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "“배고플 때 이것부터 드세요…” 포만감 높여 과식 줄이는 저칼로리 음식\n작성시간\n2026. 8. 15.조회수 2",
-      "url": "https://v.daum.net/v/1xQeuBcnHL",
-      "published_date": "2026-10-04",
-      "channel": "daum_ingam",
-      "channel_name": "인감군의건강정보",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "\"냉장고 남은 콜라 여기에 부으세요\" 세균 10억 마리 싹 사라집니다.\n작성시간\n2026. 4. 29.조회수 3",
-      "url": "https://v.daum.net/v/xpqi7ZPKKI",
-      "published_date": "2026-10-04",
-      "channel": "daum_living",
-      "channel_name": "리빙어게인",
-      "collected_date": "2026-10-04"
-    },
-    {
-      "title": "''사과는 꼭 이렇게 드세요'' 여태 잘라서 먹은 방법은 전부 틀렸습니다.\n작성시간\n2026. 4. 3.조회수 2",
-      "url": "https://v.daum.net/v/8S2iz9yONH",
-      "published_date": "2026-10-04",
-      "channel": "daum_living",
-      "channel_name": "리빙어게인",
-      "collected_date": "2026-10-04"
     }
   ],
   "counts": {
     "ardentnews": 1208,
     "wikitree": 240,
     "daum_helshu": 283,
-    "daum_wellness": 376,
-    "daum_ten": 265,
-    "daum_dogam": 379,
-    "daum_ingam": 411,
-    "daum_living": 158
+    "daum_wellness": 379,
+    "daum_ten": 266,
+    "daum_dogam": 377,
+    "daum_ingam": 403,
+    "daum_living": 157
   }
 }
