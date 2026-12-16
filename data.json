@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-16T07:14:26.716109",
+  "last_updated": "2026-12-16T22:26:43.602555",
   "channels": {
     "ardentnews": {
       "name": "아던트뉴스 생활·문화",
@@ -35,6 +35,62 @@
     }
   },
   "articles": [
+    {
+      "title": "\"전자레인지 음식 데울 때만 쓰지 마세요\"... 이 좋은 걸 왜 이제야 알았을까요",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22984",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"수백 년 버틴 주목 가지마다 하얗게 상고대가 피었다니\"… 천제단으로 이어지는 겨울 능선 산행길",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23054",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"다이소가 또 일냈다\"... 백화점에서 15만 원에 파는데 5천 원에 풀린 '신상 아이템' 정체",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22985",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"호미곶보다 1분, 정동진보다 5분 먼저 해가 뜬다니\"... 12월 31일부터 열리는 무료 해맞이 명소",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23045",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"호빵 찔 때 '이 과정' 빼먹지 마세요\"... 진작 이렇게 쪄 먹을 걸 그랬습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22979",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"3만 년 전 형성된 돌밭 사찰이라니\"... 해발 674m 능선에 펼쳐진 천연기념물 돌무더기 고찰",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23038",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"집에서 만두 만들 때 '이렇게' 해보세요\"... 한 번 맛보면 계속 이렇게 만들게 됩니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22978",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"새해까지 이어지는 초대형 페스티벌이 열렸어요\"... 사우나·마켓까지 한자리에 모인 겨울 축제",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23031",
+      "published_date": "2026-12-17",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
     {
       "title": "\"길 660m 가운데 512m가 바다 위 데크길이라니\"... 주차장에서 바로 이어지는 무료 절벽 탐방로",
       "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23019",
@@ -361,6 +417,215 @@
     {
       "title": "이것은 \"물로만 헹궈 걸어 두지 마세요\" 식탁 닦을수록 세균 옮깁니다\n작성시간\n9시간 전조회수 14",
       "url": "https://v.daum.net/v/FvMlxUztjQ",
+      "published_date": "2026-12-16",
+      "channel": "daum_living",
+      "channel_name": "리빙어게인",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"굴 물로만 씻지 말고 '이 가루' 넣어 보세요\"… 불순물이 훨씬 잘 떨어집니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22980",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"세탁기에 '이 두 가지' 한꺼번에 부어보세요\"… 살림고수들은 이미 이렇게 하고 있습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22960",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"개통 1년 만에 230만 명이 다녀갈 만하네\"... 309m 호수 위를 걷는 무료 출렁다리 명소",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23035",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"일회용 비닐장갑 '이 부분'을 가위로 잘라보세요\"... 이 좋은 걸 왜 이제야 알았을까요",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22973",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"11,000원에 노천탕·황토사우나까지 다 된다고요?\"... 반경 200m 안에 숙소 11곳 모인 대온천 단지",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23025",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"때 낀 욕실화, '이 액체'담은 대야에 넣어 보세요\"… 힘주지 않아도 물때가 쉽게 떨어집니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22975",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"산골 마을이 통째로 겨울 정원으로 바뀌었어요\"... 온 가족 겨울 체험 1순위로 꼽히는 명소",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23026",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"예전엔 산행해야 닿던 곳인데 이젠 차로 간다니\"... 일출부터 일몰까지 한눈에 펼쳐지는 절벽 사찰",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23023",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"종이컵에 '이 가루' 담아서 뜨거운 물 부어보세요\"... 욕실에 이런 변화가 생길 줄 몰랐습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22970",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"커피 캐리어 버리기 전에 '이 부분' 잘라보세요\"... 이런 활용법이 있는 줄 처음 알았습니다",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22966",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"진심으로 빌면 소원 한 가지는 꼭 이뤄준대요\"... 2026 한국관광 100선에 뽑힌 해안 절벽 사찰",
+      "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=23021",
+      "published_date": "2026-12-16",
+      "channel": "ardentnews",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "[생활정보] 연말정산 안경 구입비 세액공제 자료에서 '영수증' 누락 땐 정정 요청",
+      "url": "https://www.wikitree.co.kr/articles/1183916",
+      "published_date": "2026-12-16",
+      "channel": "wikitree",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "[건강꿀팁] 감기와 '독감'의 차이·증상 비교, 겨울철 병원에 가야 할 때 6가지",
+      "url": "https://www.wikitree.co.kr/articles/1183897",
+      "published_date": "2026-12-16",
+      "channel": "wikitree",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "17일 오늘의 띠별 운세… 대박 기운 받는 띠와 반드시 주의 필요한 띠 정체",
+      "url": "https://www.wikitree.co.kr/articles/1183802",
+      "published_date": "2026-12-16",
+      "channel": "wikitree",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "[위키꿀팁] '습도계' 숫자부터 확인해 보세요…가습기를 켤지 말지 답이 나옵니다",
+      "url": "https://www.wikitree.co.kr/articles/1183883",
+      "published_date": "2026-12-16",
+      "channel": "wikitree",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"스팸의 47배..\" 대장암 말기 환자들이 '먹지 말걸' 땅을 치고 후회한 최악의 식습관\n작성시간\n17시간 전조회수 1,350",
+      "url": "https://v.daum.net/v/qI2XAWHlaq",
+      "published_date": "2026-12-16",
+      "channel": "daum_helshu",
+      "channel_name": "헬슈오",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"계란의 47배..\" 소화 부담 없이 60대 가늘어진 팔다리 근육 채우는 '단백질 폭탄'\n작성시간\n15시간 전조회수 1,232",
+      "url": "https://v.daum.net/v/buFu8AEoxk",
+      "published_date": "2026-12-16",
+      "channel": "daum_helshu",
+      "channel_name": "헬슈오",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"그동안 독을 사 먹었구나..\" 밥상에 올라오면 어부들 기겁하는 음식 1위\n작성시간\n17시간 전조회수 1.5만",
+      "url": "https://v.daum.net/v/xt1mQErNCn",
+      "published_date": "2026-12-16",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"냉동실에 쌓여있는 이 가루 제발 버리세요..\" 간암 세포에 먹이주는 셈입니다\n작성시간\n15시간 전조회수 201",
+      "url": "https://v.daum.net/v/4F26olTs6g",
+      "published_date": "2026-12-16",
+      "channel": "daum_wellness",
+      "channel_name": "웰니스업",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"코스트코 또 대박냈다..\" 1만명이 재입고만 기다린다는 인기절정 '이것'\n작성시간\n14시간 전조회수 1만",
+      "url": "https://v.daum.net/v/1vpKr5FYOk",
+      "published_date": "2026-12-16",
+      "channel": "daum_ten",
+      "channel_name": "텐꿀팁",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"코스트코 미친 신상 나왔다..\" 사람들 카트에 뭉텅이로 쓸어담는 '이것'\n작성시간\n15시간 전조회수 3,999",
+      "url": "https://v.daum.net/v/qR6RAWHlvI",
+      "published_date": "2026-12-16",
+      "channel": "daum_ten",
+      "channel_name": "텐꿀팁",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"배, 도라지 다 제쳤다..\" 60대 폐 속 끈적한 가래 싹 녹이는 보약 음식\n작성시간\n16시간 전조회수 3,350",
+      "url": "https://v.daum.net/v/qQHOJOhDpG",
+      "published_date": "2026-12-16",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"식초물에 10번 씻어도 소용없다..\" 간암 위험 4배 높이는 곰팡이 폭탄 음식\n작성시간\n18시간 전조회수 1,780",
+      "url": "https://v.daum.net/v/VpX85f6bDg",
+      "published_date": "2026-12-16",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"당뇨환자도 부담 없이 드세요..\" 식사 전 한 줌씩 먹으면 혈당 뚝 떨어지는 음식\n작성시간\n17시간 전조회수 947",
+      "url": "https://v.daum.net/v/yPSgBioMSU",
+      "published_date": "2026-12-16",
+      "channel": "daum_dogam",
+      "channel_name": "채널도감",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"굴도 소고기도 아니었다..\" 60대 면역력 관리에 주목받는 '천연 아연' 식품\n작성시간\n18시간 전조회수 387",
+      "url": "https://v.daum.net/v/z48DPkwa3m",
+      "published_date": "2026-12-16",
+      "channel": "daum_ingam",
+      "channel_name": "인감군의건강정보",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "\"오이의 47배..\" 노년층 혈액순환과 혈압 관리에 주목받는 고칼륨 채소\n작성시간\n17시간 전조회수 172",
+      "url": "https://v.daum.net/v/ZbXD8AEolx",
+      "published_date": "2026-12-16",
+      "channel": "daum_ingam",
+      "channel_name": "인감군의건강정보",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "이 채소는 \"잎 달린 채 두지 마세요\" 사 온 날 손질 안 하면 속부터 바람 듭니다\n작성시간\n18시간 전조회수 93",
+      "url": "https://v.daum.net/v/X0LTgSyOSM",
+      "published_date": "2026-12-16",
+      "channel": "daum_living",
+      "channel_name": "리빙어게인",
+      "collected_date": "2026-12-16"
+    },
+    {
+      "title": "'배부르게 먹으세요'' 많이 먹을수록 당뇨 예방에 최고로 좋은 간식입니다.\n작성시간\n2026. 4. 11.조회수 2",
+      "url": "https://v.daum.net/v/2ZPFQh6bMr",
       "published_date": "2026-12-16",
       "channel": "daum_living",
       "channel_name": "리빙어게인",
@@ -24860,13 +25125,13 @@
     }
   ],
   "counts": {
-    "ardentnews": 1189,
-    "wikitree": 236,
-    "daum_helshu": 284,
-    "daum_wellness": 400,
-    "daum_ten": 271,
-    "daum_dogam": 363,
-    "daum_ingam": 384,
-    "daum_living": 154
+    "ardentnews": 1208,
+    "wikitree": 240,
+    "daum_helshu": 286,
+    "daum_wellness": 402,
+    "daum_ten": 273,
+    "daum_dogam": 366,
+    "daum_ingam": 386,
+    "daum_living": 156
   }
 }
